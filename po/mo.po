@@ -1,7 +1,7 @@
 msgid ""
 msgstr ""
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2018-05-27 16:13+0000\n"
 "Last-Translator: Romanic Ion Nicușor <contact.romanic@gmail.com>\n"
 "Language-Team: Moldovan <https://weblate.elementary.io/projects/switchboard/"
@@ -13,24 +13,24 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Weblate 2.18\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr "Linkul specificat '%s'  nu există, revenind la panoul principal"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "Setări sistem"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "Căutați setări"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "Nu au fost găsite setări"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr ""
 
@@ -54,11 +54,11 @@ msgstr "Rețea și wireless"
 msgid "Administration"
 msgstr "Administrare"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "Încercați să modificați termenii de căutare."
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "Niciun rezultat pentru “%s”"

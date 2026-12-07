@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2024-05-19 20:13+0000\n"
 "Last-Translator: Arno <arnoant21@gmail.com>\n"
 "Language-Team: Luxembourgish <https://l10n.elementary.io/projects/"
@@ -15,25 +15,25 @@ msgstr ""
 "X-Generator: Weblate 5.5\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:47+0000\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr ""
 "De spezifizéierte Link »%s« existéiert net, den Haaptpanel gëtt erëm gewisen"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "System-Astellungen"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "Sich eng Astellung"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "Keng Astellungen fonnt"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr "Astellungen-Plugins installéieren an Astellungen neistarten."
 
@@ -57,11 +57,11 @@ msgstr "Netzwierk & WLAN"
 msgid "Administration"
 msgstr "Administratioun"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "Probéiert eppes anescht anzeginn."
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "Keng Resultater fir »%s«"
