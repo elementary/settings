@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2024-07-05 21:16+0000\n"
 "Last-Translator: NorwayFun <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <https://l10n.elementary.io/projects/switchboard/"
@@ -20,24 +20,24 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:47+0000\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr "მითითებული ბმული '%s' არ არსებობს. მთავარ პანელზე დაბრუნება"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "სისტემის პარამეტრები"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "მოძებნეთ პარამეტრები"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "პარამეტრები ვერ ვიპოვე"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr ""
 "დააყენეთ მორგების დამატებები და თავიდან გაუშვით სისტემის მორგების პროგრამა."
@@ -62,11 +62,11 @@ msgstr "ქსელი & უსადენო"
 msgid "Administration"
 msgstr "ადმინისტრაცია"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "სცადეთ, ძებნის პირობა შეცვალოთ."
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "\"%s\"-სთვის შედეგები არაა"

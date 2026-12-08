@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2025-12-31 17:55+0000\n"
 "Last-Translator: Bas Ernst <50556177+ErnstBas@users.noreply.github.com>\n"
 "Language-Team: Dutch <https://l10n.elementaryos.org/projects/settings/extra/"
@@ -20,15 +20,15 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:48+0000\n"
 
-#: data/settings.desktop.in:5 data/settings.appdata.xml.in:9
+#: data/settings.desktop.in:4 data/settings.metainfo.xml.in:9
 msgid "System Settings"
 msgstr "Systeeminstellingen"
 
-#: data/settings.desktop.in:6 data/settings.appdata.xml.in:10
+#: data/settings.desktop.in:5 data/settings.metainfo.xml.in:10
 msgid "Change system and user settings"
 msgstr "Wijzig systeem- en gebruikersinstellingen"
 
-#: data/settings.desktop.in:8
+#: data/settings.desktop.in:7
 msgid "Center;Control;Panel;Preferences;System;"
 msgstr "Centrum;Controle;Paneel;Voorkeuren;Systeem;"
 
@@ -36,18 +36,25 @@ msgstr "Centrum;Controle;Paneel;Voorkeuren;Systeem;"
 msgid "Check for System Updates"
 msgstr "Controleer op systeemupdates"
 
-#: data/settings.appdata.xml.in:12
+#: data/settings.metainfo.xml.in:12
 msgid ""
 "A system settings application that focuses on modularity and simplicity."
 msgstr ""
 "Een toepassing voor systeeminstellingen die de focus legt op modulariteit en "
 "eenvoud."
 
-#: data/settings.appdata.xml.in:35
+#: data/settings.metainfo.xml.in:35
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/settings.appdata.xml.in:44
+#: data/settings.metainfo.xml.in:44 data/settings.metainfo.xml.in:56
+#: data/settings.metainfo.xml.in:68 data/settings.metainfo.xml.in:81
+#: data/settings.metainfo.xml.in:97 data/settings.metainfo.xml.in:113
+#: data/settings.metainfo.xml.in:121 data/settings.metainfo.xml.in:133
+msgid "Updated translations"
+msgstr "Bijgewerkte vertalingen"
+
+#: data/settings.metainfo.xml.in:55
 msgid ""
 "When selecting a search result without having opened the corresponding page "
 "first the correct sidebar row will be preselected"
@@ -55,66 +62,59 @@ msgstr ""
 "Wanneer je een zoekresultaat selecteert zonder eerst de bijbehorende pagina "
 "te openen, wordt de juiste rij in de zijbalk automatisch geselecteerd"
 
-#: data/settings.appdata.xml.in:45 data/settings.appdata.xml.in:57
-#: data/settings.appdata.xml.in:70 data/settings.appdata.xml.in:86
-#: data/settings.appdata.xml.in:102 data/settings.appdata.xml.in:110
-#: data/settings.appdata.xml.in:122
-msgid "Updated translations"
-msgstr "Bijgewerkte vertalingen"
-
-#: data/settings.appdata.xml.in:69
+#: data/settings.metainfo.xml.in:80
 msgid "Screen reader improvements"
 msgstr "Verbeteringen voor schermlezers"
 
-#: data/settings.appdata.xml.in:77
+#: data/settings.metainfo.xml.in:88
 msgid "App Updates:"
 msgstr "App updates:"
 
-#: data/settings.appdata.xml.in:79
+#: data/settings.metainfo.xml.in:90
 msgid "New redesigned app icon"
 msgstr "Nieuw opnieuw ontworpen app icoon"
 
-#: data/settings.appdata.xml.in:80
+#: data/settings.metainfo.xml.in:91
 msgid "New flatter and more responsive design"
 msgstr "Nieuw platter en meer responsief ontwerp"
 
-#: data/settings.appdata.xml.in:81
+#: data/settings.metainfo.xml.in:92
 msgid "Smoother animations"
 msgstr "Vloeiendere animaties"
 
-#: data/settings.appdata.xml.in:82
+#: data/settings.metainfo.xml.in:93
 msgid "Search results are more relevant and more clearly formatted"
 msgstr "Zoekresultaten zijn relevanter en duidelijker opgemaakt"
 
-#: data/settings.appdata.xml.in:83
+#: data/settings.metainfo.xml.in:94
 msgid "Use Portals when available"
 msgstr "Gebruik portalen wanneer beschikbaar"
 
-#: data/settings.appdata.xml.in:84
+#: data/settings.metainfo.xml.in:95
 msgid "Back Buttons have a secondary-click menu for faster navigation"
 msgstr "Terugknoppen hebben een secundaire klik-menu voor snellere navigatie"
 
-#: data/settings.appdata.xml.in:85
+#: data/settings.metainfo.xml.in:96
 msgid "Window now has a reasonable minimum size"
 msgstr "Venster heeft nu een redelijke minimumgrootte"
 
-#: data/settings.appdata.xml.in:101
+#: data/settings.metainfo.xml.in:112
 msgid "Bundle app icon"
 msgstr "Bundel app-icoon"
 
-#: data/settings.appdata.xml.in:118
+#: data/settings.metainfo.xml.in:129
 msgid "Add multitouch navigation gestures"
 msgstr "Voeg multitouch navigatiegebaren toe"
 
-#: data/settings.appdata.xml.in:119
+#: data/settings.metainfo.xml.in:130
 msgid "Better support smaller displays"
 msgstr "Betere ondersteuning voor kleinere schermen"
 
-#: data/settings.appdata.xml.in:120
+#: data/settings.metainfo.xml.in:131
 msgid "Remove old GNOME Control Center compatibility layer"
 msgstr "Verwijder oud GNOME controlecentrum compatibiliteitslaag"
 
-#: data/settings.appdata.xml.in:121
+#: data/settings.metainfo.xml.in:132
 msgid "Stability and performance improvements"
 msgstr "Stabiliteit en prestatieverbeteringen"
 

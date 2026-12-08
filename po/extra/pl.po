@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2024-09-22 14:53+0000\n"
 "Last-Translator: Marcin Serwin <marcin@serwin.dev>\n"
 "Language-Team: Polish <https://l10n.elementary.io/projects/switchboard/extra/"
@@ -21,15 +21,15 @@ msgstr ""
 "X-Generator: Weblate 5.6.2\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:48+0000\n"
 
-#: data/settings.desktop.in:5 data/settings.appdata.xml.in:9
+#: data/settings.desktop.in:4 data/settings.metainfo.xml.in:9
 msgid "System Settings"
 msgstr "Ustawienia systemowe"
 
-#: data/settings.desktop.in:6 data/settings.appdata.xml.in:10
+#: data/settings.desktop.in:5 data/settings.metainfo.xml.in:10
 msgid "Change system and user settings"
 msgstr "Zmień ustawienia systemu i użytkownika"
 
-#: data/settings.desktop.in:8
+#: data/settings.desktop.in:7
 msgid "Center;Control;Panel;Preferences;System;"
 msgstr "Centrum;Kontrola;Panel;Preferencje;System;"
 
@@ -37,85 +37,85 @@ msgstr "Centrum;Kontrola;Panel;Preferencje;System;"
 msgid "Check for System Updates"
 msgstr ""
 
-#: data/settings.appdata.xml.in:12
+#: data/settings.metainfo.xml.in:12
 msgid ""
 "A system settings application that focuses on modularity and simplicity."
 msgstr ""
 "Program zmiany ustawień systemu, który skupia się na modułowości oraz "
 "prostocie."
 
-#: data/settings.appdata.xml.in:35
+#: data/settings.metainfo.xml.in:35
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/settings.appdata.xml.in:44
+#: data/settings.metainfo.xml.in:44 data/settings.metainfo.xml.in:56
+#: data/settings.metainfo.xml.in:68 data/settings.metainfo.xml.in:81
+#: data/settings.metainfo.xml.in:97 data/settings.metainfo.xml.in:113
+#: data/settings.metainfo.xml.in:121 data/settings.metainfo.xml.in:133
+msgid "Updated translations"
+msgstr "Zaktualizowane tłumaczenia"
+
+#: data/settings.metainfo.xml.in:55
 msgid ""
 "When selecting a search result without having opened the corresponding page "
 "first the correct sidebar row will be preselected"
 msgstr ""
 
-#: data/settings.appdata.xml.in:45 data/settings.appdata.xml.in:57
-#: data/settings.appdata.xml.in:70 data/settings.appdata.xml.in:86
-#: data/settings.appdata.xml.in:102 data/settings.appdata.xml.in:110
-#: data/settings.appdata.xml.in:122
-msgid "Updated translations"
-msgstr "Zaktualizowane tłumaczenia"
-
-#: data/settings.appdata.xml.in:69
+#: data/settings.metainfo.xml.in:80
 msgid "Screen reader improvements"
 msgstr "Poprawki dla czytników ekranu"
 
-#: data/settings.appdata.xml.in:77
+#: data/settings.metainfo.xml.in:88
 msgid "App Updates:"
 msgstr "Aktualizacje aplikacji:"
 
-#: data/settings.appdata.xml.in:79
+#: data/settings.metainfo.xml.in:90
 msgid "New redesigned app icon"
 msgstr "Nowa, przeprojektowana ikona aplikacji"
 
-#: data/settings.appdata.xml.in:80
+#: data/settings.metainfo.xml.in:91
 msgid "New flatter and more responsive design"
 msgstr "Nowy responsywniejszy i bardziej płaski design"
 
-#: data/settings.appdata.xml.in:81
+#: data/settings.metainfo.xml.in:92
 msgid "Smoother animations"
 msgstr "Płynniejsze animacje"
 
-#: data/settings.appdata.xml.in:82
+#: data/settings.metainfo.xml.in:93
 msgid "Search results are more relevant and more clearly formatted"
 msgstr ""
 "Wyniki wyszukiwania są dokładniejsze i wyświetlone w bardziej zrozumiały "
 "sposób"
 
-#: data/settings.appdata.xml.in:83
+#: data/settings.metainfo.xml.in:94
 msgid "Use Portals when available"
 msgstr "Portale są używane gdy jest to możliwe"
 
-#: data/settings.appdata.xml.in:84
+#: data/settings.metainfo.xml.in:95
 msgid "Back Buttons have a secondary-click menu for faster navigation"
 msgstr "Przyciski powrotu mają menu kontekstowe do szybszej nawigacji"
 
-#: data/settings.appdata.xml.in:85
+#: data/settings.metainfo.xml.in:96
 msgid "Window now has a reasonable minimum size"
 msgstr "Okno ma teraz przemyślany rozmiar minimalny"
 
-#: data/settings.appdata.xml.in:101
+#: data/settings.metainfo.xml.in:112
 msgid "Bundle app icon"
 msgstr "Dodano ikonę aplikacji"
 
-#: data/settings.appdata.xml.in:118
+#: data/settings.metainfo.xml.in:129
 msgid "Add multitouch navigation gestures"
 msgstr "Dodano wielodotykowe gesty nawigacji"
 
-#: data/settings.appdata.xml.in:119
+#: data/settings.metainfo.xml.in:130
 msgid "Better support smaller displays"
 msgstr "Lepsze wsparcie dla małych ekranów"
 
-#: data/settings.appdata.xml.in:120
+#: data/settings.metainfo.xml.in:131
 msgid "Remove old GNOME Control Center compatibility layer"
 msgstr "Usunięto starą warstwę zgodności z GNOME Control Center"
 
-#: data/settings.appdata.xml.in:121
+#: data/settings.metainfo.xml.in:132
 msgid "Stability and performance improvements"
 msgstr "Ulepszenia stabilności i wydajności"
 

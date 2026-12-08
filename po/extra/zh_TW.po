@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2025-08-22 15:58+0000\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Chinese (Traditional Han script) <https://"
@@ -20,15 +20,15 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:48+0000\n"
 
-#: data/settings.desktop.in:5 data/settings.appdata.xml.in:9
+#: data/settings.desktop.in:4 data/settings.metainfo.xml.in:9
 msgid "System Settings"
 msgstr "系統設定值"
 
-#: data/settings.desktop.in:6 data/settings.appdata.xml.in:10
+#: data/settings.desktop.in:5 data/settings.metainfo.xml.in:10
 msgid "Change system and user settings"
 msgstr "更改系統與使用者設定值"
 
-#: data/settings.desktop.in:8
+#: data/settings.desktop.in:7
 msgid "Center;Control;Panel;Preferences;System;"
 msgstr ""
 "Center;Control;Panel;Preferences;System;中心;中央;控制;面板;偏好設定;系統;選"
@@ -38,82 +38,83 @@ msgstr ""
 msgid "Check for System Updates"
 msgstr "檢查系統更新"
 
-#: data/settings.appdata.xml.in:12
+#: data/settings.metainfo.xml.in:12
 msgid ""
 "A system settings application that focuses on modularity and simplicity."
 msgstr "注重模組化與簡潔性的系統設定應用程式。"
 
-#: data/settings.appdata.xml.in:35
+#: data/settings.metainfo.xml.in:35
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/settings.appdata.xml.in:44
-msgid ""
-"When selecting a search result without having opened the corresponding page "
-"first the correct sidebar row will be preselected"
-msgstr "選擇搜尋結果時，如果還沒有開啟它相對應的頁面，現在會在側邊欄當中預先選擇正確"
-"的列"
-
-#: data/settings.appdata.xml.in:45 data/settings.appdata.xml.in:57
-#: data/settings.appdata.xml.in:70 data/settings.appdata.xml.in:86
-#: data/settings.appdata.xml.in:102 data/settings.appdata.xml.in:110
-#: data/settings.appdata.xml.in:122
+#: data/settings.metainfo.xml.in:44 data/settings.metainfo.xml.in:56
+#: data/settings.metainfo.xml.in:68 data/settings.metainfo.xml.in:81
+#: data/settings.metainfo.xml.in:97 data/settings.metainfo.xml.in:113
+#: data/settings.metainfo.xml.in:121 data/settings.metainfo.xml.in:133
 msgid "Updated translations"
 msgstr "翻譯更新"
 
-#: data/settings.appdata.xml.in:69
+#: data/settings.metainfo.xml.in:55
+msgid ""
+"When selecting a search result without having opened the corresponding page "
+"first the correct sidebar row will be preselected"
+msgstr ""
+"選擇搜尋結果時，如果還沒有開啟它相對應的頁面，現在會在側邊欄當中預先選擇正確"
+"的列"
+
+#: data/settings.metainfo.xml.in:80
 msgid "Screen reader improvements"
 msgstr "螢幕閱讀器相關改善"
 
-#: data/settings.appdata.xml.in:77
+#: data/settings.metainfo.xml.in:88
 msgid "App Updates:"
 msgstr "應用程式更新："
 
-#: data/settings.appdata.xml.in:79
+#: data/settings.metainfo.xml.in:90
 msgid "New redesigned app icon"
 msgstr "重新設計過的應用程式圖示"
 
-#: data/settings.appdata.xml.in:80
+#: data/settings.metainfo.xml.in:91
 msgid "New flatter and more responsive design"
 msgstr "改為使用扁平化且更為響應式的設計"
 
-#: data/settings.appdata.xml.in:81
+#: data/settings.metainfo.xml.in:92
 msgid "Smoother animations"
 msgstr "讓動畫效果更平滑"
 
-#: data/settings.appdata.xml.in:82
+#: data/settings.metainfo.xml.in:93
 msgid "Search results are more relevant and more clearly formatted"
 msgstr "搜尋結果現在更有相關，且顯示地更清楚"
 
-#: data/settings.appdata.xml.in:83
+#: data/settings.metainfo.xml.in:94
 msgid "Use Portals when available"
 msgstr "可用時使用桌面入口"
 
-#: data/settings.appdata.xml.in:84
+#: data/settings.metainfo.xml.in:95
 msgid "Back Buttons have a secondary-click menu for faster navigation"
 msgstr "為返回按鈕增加次要點擊選單，讓瀏覽能更迅速"
 
-#: data/settings.appdata.xml.in:85
+#: data/settings.metainfo.xml.in:96
 msgid "Window now has a reasonable minimum size"
 msgstr "為視窗指定合理的最小尺寸"
 
-#: data/settings.appdata.xml.in:101
+#: data/settings.metainfo.xml.in:112
 msgid "Bundle app icon"
 msgstr "打包應用程式圖示"
 
-#: data/settings.appdata.xml.in:118
+#: data/settings.metainfo.xml.in:129
 msgid "Add multitouch navigation gestures"
 msgstr "新增多點瀏覽手勢"
 
-#: data/settings.appdata.xml.in:119
+#: data/settings.metainfo.xml.in:130
 msgid "Better support smaller displays"
 msgstr "改善對較小的顯示器的支援"
 
-#: data/settings.appdata.xml.in:120
+#: data/settings.metainfo.xml.in:131
 msgid "Remove old GNOME Control Center compatibility layer"
 msgstr "移除舊的 GNOME 控制中心相容層"
 
-#: data/settings.appdata.xml.in:121
+#: data/settings.metainfo.xml.in:132
 msgid "Stability and performance improvements"
 msgstr "穩定性與效能改善"
 

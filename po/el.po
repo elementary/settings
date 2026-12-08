@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2026-06-29 01:01+0000\n"
 "Last-Translator: Jim Spentzos <jimspentzos2000@gmail.com>\n"
 "Language-Team: Greek <https://l10n.elementaryos.org/projects/settings/"
@@ -20,26 +20,26 @@ msgstr ""
 "X-Generator: Weblate 2026.5\n"
 "X-Launchpad-Export-Date: 2017-02-10 05:37+0000\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr ""
 "Ο καθορισμένος σύνδεσμος «%s» δεν υπάρχει, θα γίνει επιστροφή στον κύριο "
 "πίνακα"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "Ρυθμίσεις συστήματος"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "Αναζήτηση ρυθμίσεων"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "Δεν βρέθηκαν ρυθμίσεις"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr ""
 "Εγκαταστήστε τα πρόσθετα ρυθμίσεων και εκκινήστε εκ νέου τις Ρυθμίσεις "
@@ -65,11 +65,11 @@ msgstr "Δίκτυο και ασύρματη σύνδεση"
 msgid "Administration"
 msgstr "Διαχείριση"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "Δοκιμάστε να αλλάξετε τους όρους αναζήτησης."
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "Κανένα αποτέλεσμα για «%s»"
