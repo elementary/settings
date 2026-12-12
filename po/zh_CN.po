@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2025-08-03 09:55+0000\n"
 "Last-Translator: JieXu <xujie0739@qq.com>\n"
 "Language-Team: Chinese (Simplified Han script) <https://"
@@ -20,24 +20,24 @@ msgstr ""
 "X-Generator: Weblate 5.11.4\n"
 "X-Launchpad-Export-Date: 2017-02-02 05:48+0000\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr "定向链接 '%s' 不存在，正在跳转主面板"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "系统设置"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "搜索设置"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "未找到相关设置"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr "请安装设置插件并重新打开系统设置。"
 
@@ -61,11 +61,11 @@ msgstr "网络"
 msgid "Administration"
 msgstr "系统"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "尝试更改搜索内容。"
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "未找到与 “%s” 相关的结果"

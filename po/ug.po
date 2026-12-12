@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2016-12-19 08:31+0000\n"
 "Last-Translator: Avi Romanoff <Unknown>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -13,24 +13,24 @@ msgstr ""
 "X-Launchpad-Export-Date: 2017-02-02 05:48+0000\n"
 "X-Generator: Launchpad (build 18315)\n"
 
-#: src/Application.vala:113
+#: src/Application.vala:104
 #, c-format
 msgid "Specified link '%s' does not exist, going back to the main panel"
 msgstr "ئۇلىنىش  '%s'  مەۋجۇت ئەمەس، باشبەتكە قايتىۋاتىدۇ"
 
-#: src/Application.vala:148
+#: src/Application.vala:139
 msgid "System Settings"
 msgstr "سىستېما تەڭشەكلىرى"
 
-#: src/CategoryView.vala:28
+#: src/CategoryView.vala:29
 msgid "Search Settings"
 msgstr "تەڭشەكلەرنى ئىزدەش"
 
-#: src/CategoryView.vala:45
+#: src/CategoryView.vala:46
 msgid "No Settings Found"
 msgstr "مۇناسىۋەتلىك تەڭشەكلەر تىپىلمىدى"
 
-#: src/CategoryView.vala:46
+#: src/CategoryView.vala:47
 msgid "Install settings plugins and re-launch System Settings."
 msgstr ""
 
@@ -54,11 +54,11 @@ msgstr "تور"
 msgid "Administration"
 msgstr "باشقۇرۇش"
 
-#: src/SearchView.vala:30
+#: src/SearchView.vala:34
 msgid "Try changing search terms."
 msgstr "ئىزدەش مەزنۇنىنى ئۆزگەرتىپ سىناپ بىقىڭ."
 
-#: src/SearchView.vala:50
+#: src/SearchView.vala:55
 #, c-format
 msgid "No Results for “%s”"
 msgstr "“%s” غا مۇناسىۋەتلىك مەزمۇن يوق"

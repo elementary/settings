@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: switchboard\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-07-26 03:37+0000\n"
+"POT-Creation-Date: 2026-12-07 20:13+0000\n"
 "PO-Revision-Date: 2022-05-28 18:45+0000\n"
 "Last-Translator: Özgür Baskin <queeup@zoho.com>\n"
 "Language-Team: Turkish <https://l10n.elementary.io/projects/switchboard/"
@@ -20,15 +20,15 @@ msgstr ""
 "X-Generator: Weblate 4.4.2\n"
 "X-Launchpad-Export-Date: 2017-02-11 05:34+0000\n"
 
-#: data/settings.desktop.in:5 data/settings.appdata.xml.in:9
+#: data/settings.desktop.in:4 data/settings.metainfo.xml.in:9
 msgid "System Settings"
 msgstr "Sistem Ayarları"
 
-#: data/settings.desktop.in:6 data/settings.appdata.xml.in:10
+#: data/settings.desktop.in:5 data/settings.metainfo.xml.in:10
 msgid "Change system and user settings"
 msgstr "Sistem ve kullanıcı ayarlarını değiştir"
 
-#: data/settings.desktop.in:8
+#: data/settings.desktop.in:7
 msgid "Center;Control;Panel;Preferences;System;"
 msgstr "Merkez;Kontrol;Panel;Tercihler;Sistem;Center;Control;Preferences;System;"
 
@@ -36,81 +36,81 @@ msgstr "Merkez;Kontrol;Panel;Tercihler;Sistem;Center;Control;Preferences;System;
 msgid "Check for System Updates"
 msgstr ""
 
-#: data/settings.appdata.xml.in:12
+#: data/settings.metainfo.xml.in:12
 msgid ""
 "A system settings application that focuses on modularity and simplicity."
 msgstr "Modülerlik ve basitliğe odaklanan bir sistem ayarları uygulaması."
 
-#: data/settings.appdata.xml.in:35
+#: data/settings.metainfo.xml.in:35
 msgid "elementary, Inc."
 msgstr "elementary, Inc."
 
-#: data/settings.appdata.xml.in:44
+#: data/settings.metainfo.xml.in:44 data/settings.metainfo.xml.in:56
+#: data/settings.metainfo.xml.in:68 data/settings.metainfo.xml.in:81
+#: data/settings.metainfo.xml.in:97 data/settings.metainfo.xml.in:113
+#: data/settings.metainfo.xml.in:121 data/settings.metainfo.xml.in:133
+msgid "Updated translations"
+msgstr "Çeviriler güncellendi"
+
+#: data/settings.metainfo.xml.in:55
 msgid ""
 "When selecting a search result without having opened the corresponding page "
 "first the correct sidebar row will be preselected"
 msgstr ""
 
-#: data/settings.appdata.xml.in:45 data/settings.appdata.xml.in:57
-#: data/settings.appdata.xml.in:70 data/settings.appdata.xml.in:86
-#: data/settings.appdata.xml.in:102 data/settings.appdata.xml.in:110
-#: data/settings.appdata.xml.in:122
-msgid "Updated translations"
-msgstr "Çeviriler güncellendi"
-
-#: data/settings.appdata.xml.in:69
+#: data/settings.metainfo.xml.in:80
 msgid "Screen reader improvements"
 msgstr ""
 
-#: data/settings.appdata.xml.in:77
+#: data/settings.metainfo.xml.in:88
 msgid "App Updates:"
 msgstr ""
 
-#: data/settings.appdata.xml.in:79
+#: data/settings.metainfo.xml.in:90
 msgid "New redesigned app icon"
 msgstr ""
 
-#: data/settings.appdata.xml.in:80
+#: data/settings.metainfo.xml.in:91
 msgid "New flatter and more responsive design"
 msgstr ""
 
-#: data/settings.appdata.xml.in:81
+#: data/settings.metainfo.xml.in:92
 msgid "Smoother animations"
 msgstr ""
 
-#: data/settings.appdata.xml.in:82
+#: data/settings.metainfo.xml.in:93
 msgid "Search results are more relevant and more clearly formatted"
 msgstr ""
 
-#: data/settings.appdata.xml.in:83
+#: data/settings.metainfo.xml.in:94
 msgid "Use Portals when available"
 msgstr ""
 
-#: data/settings.appdata.xml.in:84
+#: data/settings.metainfo.xml.in:95
 msgid "Back Buttons have a secondary-click menu for faster navigation"
 msgstr ""
 
-#: data/settings.appdata.xml.in:85
+#: data/settings.metainfo.xml.in:96
 msgid "Window now has a reasonable minimum size"
 msgstr ""
 
-#: data/settings.appdata.xml.in:101
+#: data/settings.metainfo.xml.in:112
 msgid "Bundle app icon"
 msgstr ""
 
-#: data/settings.appdata.xml.in:118
+#: data/settings.metainfo.xml.in:129
 msgid "Add multitouch navigation gestures"
 msgstr "Çok noktalı dokunma ile gezinme hareketleri eklendi"
 
-#: data/settings.appdata.xml.in:119
+#: data/settings.metainfo.xml.in:130
 msgid "Better support smaller displays"
 msgstr "Daha küçük ekranlar şimdi daha iyi destekleyniyor"
 
-#: data/settings.appdata.xml.in:120
+#: data/settings.metainfo.xml.in:131
 msgid "Remove old GNOME Control Center compatibility layer"
 msgstr "Eski GNOME Kontrol Merkezi uyumluluk katmanı kaldırıldı"
 
-#: data/settings.appdata.xml.in:121
+#: data/settings.metainfo.xml.in:132
 msgid "Stability and performance improvements"
 msgstr "Kararlılık ve Performans iyileştirmeleri"
 
