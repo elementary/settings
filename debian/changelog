@@ -1,3 +1,9 @@
+io.elementary.settings (9.0.0) resolute; urgency=medium
+
+  * Release 9.0.0
+
+ -- Danielle Foré <danielle@elementary.io>  Tue, 15 Dec 2026 09:18:19 -0800
+
 io.elementary.settings (8.0.3) noble; urgency=medium
 
   * Release 8.0.3
