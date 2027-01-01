@@ -14,13 +14,13 @@ io.elementary.settings (8.0.2) noble; urgency=medium
 
   * Release 8.0.2 (#331)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 23 Oct 2024 00:58:42 +0000
+ -- elementary <builds@elementary.io>  Wed, 23 Oct 2024 00:58:42 +0000
 
 io.elementary.settings (8.0.1) noble; urgency=medium
 
   * Release 8.0.1 (#321)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 24 Sep 2024 18:13:27 +0000
+ -- elementary <builds@elementary.io>  Tue, 24 Sep 2024 18:13:27 +0000
 
 io.elementary.settings (8.0.0) noble; urgency=medium
 
@@ -36,7 +36,7 @@ io.elementary.settings (6.0.2) jammy; urgency=medium
   * AppData: Reorganize (#235)
   * Bundle app icon (#230)
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 14 Jun 2022 17:48:32 +0000
+ -- elementary <builds@elementary.io>  Tue, 14 Jun 2022 17:48:32 +0000
 
 io.elementary.settings (6.0.1) bionic; urgency=medium
 
@@ -47,7 +47,7 @@ io.elementary.settings (6.0.1) bionic; urgency=medium
   * l10n: Correctly setup the locales (#214)
   * AppData typo: compatability → compatibility
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 03 May 2022 19:47:51 +0000
+ -- elementary <builds@elementary.io>  Tue, 03 May 2022 19:47:51 +0000
 
 io.elementary.settings (6.0.0) bionic; urgency=medium
 
@@ -80,7 +80,7 @@ io.elementary.settings (6.0.0) bionic; urgency=medium
   * SearchView: Fix "assertion 'GTK_IS_ENTRY (entry)' failed" error
     (#157)
 
- -- elementary, Inc. <builds@elementary.io>  Wed, 14 Jul 2021 17:12:09 +0000
+ -- elementary <builds@elementary.io>  Wed, 14 Jul 2021 17:12:09 +0000
 
 io.elementary.settings (2.4.0) bionic; urgency=medium
 
@@ -97,7 +97,7 @@ io.elementary.settings (2.4.0) bionic; urgency=medium
   * Add SearchView (#147)
   * Application: use move_focus when pressing down (#148)
 
- -- elementary, Inc. <builds@elementary.io>  Thu, 30 Apr 2020 20:49:00 +0000
+ -- elementary <builds@elementary.io>  Thu, 30 Apr 2020 20:49:00 +0000
 
 io.elementary.settings (2.3.9) bionic; urgency=medium
 
@@ -106,7 +106,7 @@ io.elementary.settings (2.3.9) bionic; urgency=medium
   * Update translation template
   * Update io.elementary.io.elementary.settings.appdata.xml.in
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 30 Mar 2020 21:02:44 +0000
+ -- elementary <builds@elementary.io>  Mon, 30 Mar 2020 21:02:44 +0000
 
 io.elementary.settings (2.3.8) bionic; urgency=medium
 
@@ -121,7 +121,7 @@ io.elementary.settings (2.3.8) bionic; urgency=medium
   * Add Gettext Updates to Actions
   * .github: Rename release.yml to release.md
 
- -- elementary, Inc. <builds@elementary.io>  Tue, 14 Jan 2020 23:18:47 +0000
+ -- elementary <builds@elementary.io>  Tue, 14 Jan 2020 23:18:47 +0000
 
 io.elementary.settings (2.3.7) bionic; urgency=medium
 
@@ -143,7 +143,7 @@ io.elementary.settings (2.3.7) bionic; urgency=medium
   * Create FUNDING.yml
   * AppData: Add compulsory for Pantheon (#102)
 
- -- elementary, Inc. <builds@elementary.io>  Mon, 04 Nov 2019 22:11:38 +0000
+ -- elementary <builds@elementary.io>  Mon, 04 Nov 2019 22:11:38 +0000
 
 io.elementary.settings (2.3.6) bionic; urgency=medium
 
