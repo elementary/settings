@@ -1,5 +1,5 @@
 Format: http://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
-Source: https://github.com/elementary/switchboard
+Source: https://github.com/elementary/settings
 
 Files: *
 Copyright: 2011 Fabian Thoma <fabian@elementaryos.org>
