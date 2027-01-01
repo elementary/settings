@@ -26,11 +26,6 @@ Copyright: 2011 Avi Romanoff <avi@elementaryos.org>
 License: GPL-3+
 
 
-Files: debian/watch
-Copyright: 2014 Bart Martens <bartm@debian.org>
-License: GPL-3+
-
-
 License: GPL-3+
  This package is free software: you can redistribute it and/or modify
  it under the terms of the GNU General Public License as published by
