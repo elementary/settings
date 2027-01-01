@@ -1,4 +1,0 @@
-version=3
-opts=dversionmangle=s/\+dfsg$// \
-https://github.com/elementary/switchboard/archive/ \
-.*/(\d\S*)\.(?:tar\.xz|txz|tar\.bz2|tbz2|tar\.gz|tgz)
