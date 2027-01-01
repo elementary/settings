@@ -20,3 +20,41 @@ libswitchboard-3.so.0 libswitchboard-3-0 #MINVER#
  switchboard_plugs_manager_get_plugs@Base 2.0~bzr468
  switchboard_plugs_manager_get_type@Base 2.0~bzr468
  switchboard_plugs_manager_has_plugs@Base 2.0~bzr468
+ switchboard_settings_page_add_button@Base 8.0.0
+ switchboard_settings_page_add_start_button@Base 8.0.0
+ switchboard_settings_page_construct@Base 8.0.0
+ switchboard_settings_page_get_activatable@Base 8.0.0
+ switchboard_settings_page_get_avatar_paintable@Base 8.0.0
+ switchboard_settings_page_get_child@Base 8.0.0
+ switchboard_settings_page_get_description@Base 8.0.0
+ switchboard_settings_page_get_header@Base 8.0.0
+ switchboard_settings_page_get_icon@Base 8.0.0
+ switchboard_settings_page_get_show_end_title_buttons@Base 8.0.0
+ switchboard_settings_page_get_status@Base 8.0.0
+ switchboard_settings_page_get_status_switch@Base 8.0.0
+ switchboard_settings_page_get_status_type@Base 8.0.0
+ switchboard_settings_page_get_title@Base 8.0.0
+ switchboard_settings_page_get_type@Base 8.0.0
+ switchboard_settings_page_get_with_avatar@Base 8.0.0
+ switchboard_settings_page_set_avatar_paintable@Base 8.0.0
+ switchboard_settings_page_set_child@Base 8.0.0
+ switchboard_settings_page_set_description@Base 8.0.0
+ switchboard_settings_page_set_icon@Base 8.0.0
+ switchboard_settings_page_set_show_end_title_buttons@Base 8.0.0
+ switchboard_settings_page_set_status@Base 8.0.0
+ switchboard_settings_page_set_status_type@Base 8.0.0
+ switchboard_settings_page_set_title@Base 8.0.0
+ switchboard_settings_page_status_type_get_type@Base 8.0.0
+ switchboard_settings_sidebar_construct@Base 8.0.0
+ switchboard_settings_sidebar_get_show_title_buttons@Base 8.0.0
+ switchboard_settings_sidebar_get_stack@Base 8.0.0
+ switchboard_settings_sidebar_get_type@Base 8.0.0
+ switchboard_settings_sidebar_get_visible_child_name@Base 8.0.0
+ switchboard_settings_sidebar_new@Base 8.0.0
+ switchboard_settings_sidebar_row_construct@Base 8.0.0
+ switchboard_settings_sidebar_row_get_page@Base 8.0.0
+ switchboard_settings_sidebar_row_get_type@Base 8.0.0
+ switchboard_settings_sidebar_row_new@Base 8.0.0
+ switchboard_settings_sidebar_row_set_status_type@Base 8.0.0
+ switchboard_settings_sidebar_set_show_title_buttons@Base 8.0.0
+ switchboard_settings_sidebar_set_visible_child_name@Base 8.0.0
